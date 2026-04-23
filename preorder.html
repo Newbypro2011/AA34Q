@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pre-Order Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Science Project Pre-Order</h2>
+
+        <div>This project was inspired by the need to address the problem of air pollution and health risks caused by secondhand smoke in outdoor smoking areas and provide a practical solution for outdoor smoke filtration. Unlike indoor ventilation systems
+            designed for enclosed spaces, this system is suitable for open-air environments. It combines an exhaust fan with a specialized filter bilayer to capture harmful smoke particles before releasing cleaner air, reducing air pollution in designated
+            smoking zones.</div>
+        <!-- Error Message Area -->
+        <div id="errorMsg" class="error"></div>
+
+        <form onsubmit="return handleOrder()">
+
+            <label>Name:</label>
+            <input type="text" id="name">
+
+            <label>Product:</label>
+            <select id="variant">
+                <option value="">Select</option>
+                <option value="value1">Vent-It-Out Original Model</option>
+                <option value="value2">Vent-it-Out 2.0</option>
+            </select>
+
+            <label>Quantity:</label>
+            <input type="number" id="quantity">
+
+            <label>Pickup Method:</label>
+            <select id="pickup">
+                <option value="">Select</option>
+                <option value="Delivery">Delivery</option>
+                <option value="Meetup">Meetup</option>
+            </select>
+
+            <label>Address (for delivery only):</label>
+            <input type="text" id="address">
+
+            <label>
+                <input type="checkbox" id="terms"> I accept terms
+            </label>
+            <br><br>
+
+            <button type="button" onclick="loadPreviousOrder()">Load Previous Order</button>
+            <button type="submit">Submit</button>
+
+        </form>
+    </div>
+
+
+</body>
+<script src="scripts.js"></script>
+
+</html>
